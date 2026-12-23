@@ -73,6 +73,14 @@ footer { font: 0.85rem var(--mono); color: var(--muted); border-top: 1px solid v
   <h2>Selected work</h2>
   <div class="projects">
     <article class="proj">
+      <div class="when">2026 · Course project</div>
+      <div>
+        <h4><a href="https://github.com/jacksontharris/madeira-dredge-detection">Finding gold-mining dredges on the Madeira River with synthetic aperture radar (SAR)</a></h4>
+        <p>Dredges pump gold-bearing sediment off the riverbed, and they can be gone by the next satellite image. Automatic detectors run on Sentinel-1 radar for a published USGS study catch most of them, but they also flag docks, dams and stretches of riverbank. I trained a model to sort the real dredges from the false alarms, averaging a logistic regression with a small neural network that looks at the radar image itself. On 34 sites it had never seen, it cut false positives from 27 to 5 and still found 40 of the 41 labeled dredges. It struggles with dredges moored in a row along the bank, and I've only tested it on this one river, over five weeks in 2019. The <a href="https://github.com/jacksontharris/madeira-dredge-detection/blob/main/report/Madeira_River_Dredge_Detection_report.pdf">full report</a> and code are on GitHub.</p>
+        <div class="tags"><span>Sentinel-1 radar</span><span>PyTorch</span><span>scikit-learn</span><span>gold mining</span></div>
+      </div>
+    </article>
+    <article class="proj">
       <div class="when">2026 · Consulting</div>
       <div>
         <h4>Coffee on recently cleared forest in Central America</h4>
